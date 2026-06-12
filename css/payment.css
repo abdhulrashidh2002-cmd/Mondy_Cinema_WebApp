@@ -1,0 +1,89 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:linear-gradient(135deg,black,white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #eee;
+}
+
+.payment-container {
+  background: #1e1e1e;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+  width: 370px;
+  color: #ddd;
+  border: 1px solid white;
+
+}
+
+.payment-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: white;
+  font-size: 25px;
+  line-height: 30px;
+}
+.logos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.logos img {
+    height: 35px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #bbb;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="number"]
+ {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  border: 1.8px solid #333;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 500px;
+  background: #2a2a2a;
+  color: #eee;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus
+{
+  outline: none;
+  border-color: #4e89ff;
+  background: #333;
+  color: #fff;
+}
+
+.btn-pay {
+  width: 100%;
+  background: #4e89ff;
+  color: white;
+  font-weight: 700;
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border-radius: 20px;
+}
+
+.btn-pay:hover {
+  background: #3a63d7;
+}
+
+

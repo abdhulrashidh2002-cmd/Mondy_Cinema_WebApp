@@ -1,0 +1,58 @@
+ body {
+      
+      background: white;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .confirm-box {
+      max-width: 400px;
+      padding: 25px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      text-align: center;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+    .confirm-box h3 {
+      margin-bottom: 20px;
+      font-size: 20px;
+      color: #333;
+    }
+
+    .confirm-box .btn {
+      padding: 10px 25px;
+      margin: 0 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.3s ease;
+    }
+
+    .confirm-box .btn.yes {
+      background: #e74c3c;
+      color: #fff;
+    }
+
+    .confirm-box .btn.no {
+      background: #6c757d;
+      color: #fff;
+    }
+
+    .confirm-box .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .confirm-box .btn:active {
+      transform: scale(0.95);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }

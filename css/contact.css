@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:#0c0c0c;
+    color: white;
+}
+.top-wrapper{
+    width: 100%;
+    height: 400px;
+    background-image: url("https://kccmultiplex.lk/assets/images/bg_contact-us-min.jpg");
+    background-size: cover;
+    padding-top: 20px;
+   
+}
+
+.top-navigator{
+    width: 90%;
+    height: 80px;
+    margin-left: 5%;
+    display: flex;
+    background-color: rgb(0,0,0,0.8);
+    position: relative;
+    z-index: 1;
+    
+   
+   
+    
+}
+.name{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    align-items:center;
+    justify-content: left;
+    padding-left: 20px;
+    color: white;
+}
+.nav-links{
+    width: 60%;
+    height: 100%;
+    margin-left: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 60px;
+    padding-right: 30px;
+    
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    
+}
+.nav-links a:hover{
+ color: orange;
+}
+.nav-links button{
+  background-color: rgb(241, 241, 241,0.9); 
+  color: #000; 
+  border: 2px solid orange; 
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.nav-links button:hover{
+    background-color: orangered;
+    color: white;
+}
+
+.note{
+    width: 90%;
+    height: 50px;
+   margin: 20px 5%;
+
+}
+.note h1{
+    color: lightgray;
+    font-family:'Times New Roman', Times, serif;
+    
+}
+
+.contact-body{
+    width: 100%;
+    height: auto;
+    margin-top: 60px;
+    margin-bottom: 30px;
+
+}
+.contact-inner{
+    width: 90%;
+    height: 100%;
+    margin-left: 5%;
+    display: flex;
+}
+.inner-left-contact{
+    width: 50%;
+    height: 100%;
+    flex: 1;
+    margin: 0 15px;
+}
+.left-content-top{
+    width: 90%;
+    height: auto;
+    margin-left: 5%;
+    padding-top: 20px;
+}
+.left-content-top span{
+    color: rgb(35, 3, 35);
+   margin-bottom: 10px;
+}
+.left-content-top h1{
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.left-content-down{
+    width: 50%;
+    height: 80px;
+    display: flex;
+    margin-top: 30px;
+}
+.left-icon{
+    width: 30%;
+    height: 100%;
+   
+    color: rgb(146, 199, 216);
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.left-content{
+  width: 50%;
+    height: 100%;
+    margin-right: 10%;
+    padding-top: 15px;
+}
+.inner-left-contact {
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.form-container {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 0, 70, 0.6);
+  width: 500px;
+  color: #fff;
+}
+
+.form-container h1 {
+  text-align: center;
+  color: #ff0046;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.form-container label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+
+.form-container input[type="text"],
+.form-container input[type="number"],
+.message-form {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 14px;
+  box-shadow: inset 0 0 5px rgba(255, 0, 70, 0.4);
+  transition: all 0.3s ease;
+}
+
+.form-container input:focus,
+.message-form:focus {
+  box-shadow: 0 0 8px #ff0046;
+}
+
+.button-message {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #ff0046, #ff6600);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.button-message:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #ff6600, #ff0046);
+}
+

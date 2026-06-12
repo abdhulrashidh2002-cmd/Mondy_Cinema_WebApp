@@ -1,0 +1,76 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: rgb(16, 16, 16,0.4);
+  margin: 0;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 80vh;
+}
+
+.profile-container {
+  background: black;
+  padding: 25px 30px;
+  border-radius: 18px;
+  box-shadow: 0 0 20px rgba(255, 0, 70, 0.3);
+  width: 500px;
+  margin: 15px auto;
+  text-align: center;
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 30px rgba(255, 0, 70, 0.6);
+}
+
+.profile-header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.profile-header h2 {
+  margin: 10px 0 8px;
+  font-size: 20px;
+  color: whitesmoke;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.profile-header p,
+.profile-header span,
+.profile-header strong {
+  display: block;
+  margin: 5px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.profile-header strong {
+  color: blue;
+  font-size: 15px;
+}
+
+.profile-header button {
+  background: linear-gradient(90deg, #ff0046, #ff6600);
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px 18px;
+  border-radius: 8px;
+  margin: 30px 5px 50px 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+  
+}
+
+.profile-header button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #ff6600, #ff0046);
+}

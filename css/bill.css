@@ -1,0 +1,62 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: darkgray;
+    padding: 30px;
+}
+
+
+.receipt {
+    max-width: 500px;
+    background-color: #ffffff;
+    margin: 0 auto;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    color: black;
+    font-size: 18px;
+   
+}
+
+.receipt h2 {
+    color: navy;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+
+.receipt p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 8px 0;
+    color: black;
+}
+
+.receipt p strong {
+    color: #555555;
+    font-weight: bold;
+}
+
+
+.receipt button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    background:navy;
+    color: white;
+    transition: all 0.3s ease;
+    
+}
+
+.receipt button:hover {
+    background-color: #218838;
+}
+
+.receipt button a {
+    text-decoration: none;
+    color: white;
+}
+

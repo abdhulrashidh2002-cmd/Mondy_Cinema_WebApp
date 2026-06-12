@@ -1,0 +1,67 @@
+body{
+   font-family: "Bitstream Charter", sans-serif;
+   max-width: 500px;
+   margin: 50px auto;
+   padding: 20px;
+   background:rgba(0, 0,0,0.7);
+   max-height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+}
+.form-container{
+   background: rgba(255, 255, 255, 0.5);
+   padding: 40px;
+   border-radius: 12px;
+   box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+   width: 100%;
+   
+}
+
+.signup-form{
+    padding-bottom: 100px;
+}
+h2{
+   text-align: center;
+   color: black;
+   margin-bottom: 30px;
+   font-size: 28px;
+}
+.form-group{
+   margin-bottom: 20px;
+}
+label{
+   display: block;
+   margin-bottom: 8px;
+   color: black;
+   font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"]{
+   width: 100%;
+   padding: 12px 15px;
+   border: 2px solid #ddd;
+   font-size: 16px;
+   transition: all 0.3s ease;
+   box-sizing: border-box;
+}
+
+
+   .submitBtn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(90deg,black, white);
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.3s ease;
+    }
+
+    .submitBtn:hover {
+      transform: scale(1.05);
+      background: linear-gradient(90deg, #ff6600, #ff0046);
+    }

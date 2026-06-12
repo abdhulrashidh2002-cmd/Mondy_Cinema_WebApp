@@ -1,0 +1,102 @@
+/*footer*/
+.footer-wrapper{
+    width: 95%;
+    height: auto;
+    margin-left: 2.5%;
+}
+.footer-context {
+    width: 100%;
+    padding: 80px 0;
+   margin-top: 100px;
+   background: linear-gradient(90deg, #111, #333);
+   overflow: hidden;
+}
+
+.company-name-wrapper {
+    width: 90%;
+    margin-left: 5%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.company-name-wrapper{
+    color: white;
+}
+
+
+
+.footer-contact-wrapper {
+    width: 90%;
+    margin-left: 5%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+.footer-contact-elements {
+    width: 300px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.footer-contact-elements h5 {
+    color: white;
+    font-size: 18px;
+    margin: 20px 0 0 0;
+    font-weight: 400;
+    text-align: center;
+}
+
+.footer-contact-elements h6 {
+    color: lightgray;
+    font-size: 14px;
+    margin: 20px 0 0 0;
+    font-weight: 400;
+}
+
+.footer-nav-wrapper {
+    width: 90%;
+    margin-left: 5%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    overflow: auto;
+}
+
+.footer-nav-wrapper ul {
+    display: flex;
+    margin: 0;
+    list-style: none;
+}
+
+.footer-nav-wrapper ul li {
+    padding: 0 20px;
+}
+
+.footer-nav-wrapper ul li a {
+    text-decoration: none;
+    color:white;
+}
+
+.footer-nav-wrapper ul li a:hover {
+     color: orange;
+}
+
+.footer-rights-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.footer-rights-wrapper p {
+    text-align: center;
+    color: white;
+    font-size: 15px;
+}
+
+/*footer*/

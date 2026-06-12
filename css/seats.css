@@ -1,0 +1,110 @@
+ .body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background:#f4f4f4 ;
+ }
+ 
+
+
+.seat-map {
+  border-collapse: collapse;
+  margin: 20px auto;
+}
+
+.seat-map td {
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  vertical-align: middle;
+  border: 1px solid #444;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.seat input[type="checkbox"] {
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+/* Seat states */
+.seat.available {
+  background-color: #4caf50; 
+  color: white;
+}
+
+.seat.booked {
+  background-color: #d9534f; 
+  color: white;
+  cursor: not-allowed;
+}
+
+.seat.booked input[type="checkbox"] {
+  display: none; 
+}
+
+
+.cinema-screen {
+        width: 80%;
+        margin: 20px auto;
+        height: 40px;
+        background: linear-gradient(to bottom, #ddd, #aaa);
+        border-radius: 0 0 50% 50%;
+        text-align: center;
+        line-height: 40px;
+        font-weight: bold;
+        font-size: 18px;
+        color: #222;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* Book button */
+.btn-book {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background: #2196f3;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-book:hover {
+  background: #1976d2;
+}
+
+.booking-summary{
+      border: 2px solid #333;
+            padding: 20px;
+            margin: 30px auto;
+            width: 450px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.booking-summary h2{
+    margin-bottom: 10px;
+}
+.booking-summary p{
+    margin: 10px 0;
+    font-size: 18px;
+}
+.highlight{
+    font-weight: bold;
+    color: darkblue;
+}
+.payment-btn{
+        margin-top: 20px;
+        padding: 10px 18px;
+        background: rgb(6, 160, 6);
+        color: white;
+        font-size: 16px;
+        border: 1px olid black;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-bottom: 20px;
+}
+.payment-btn:hover{
+    background-color: darkgreen;
+}

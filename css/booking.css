@@ -1,0 +1,179 @@
+.form-group{
+    margin: 15px 0;
+}
+.movie-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 5px;
+   
+}
+
+.date-button,
+.time-button {
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    border: 2px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.2s;
+}
+
+.date-button:hover,
+.time-button:hover {
+    background-color: orange;
+    color: black;
+}
+
+.date-button.selected,
+.time-button.selected {
+    background-color: #4CAF50 !important;
+    color: white !important;
+    border: 1px solid #4CAF50 !important;
+}
+/* Form Wrapper */
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+/* Inner Form Container */
+.form-inner {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 30px 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 500px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Form Heading */
+.form-inner h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Movie Container / Buttons */
+.movie-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Movie Option & Date Buttons */
+.movie-option,
+.date-button {
+    background-color: #f5f5f5;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    flex: 1 1 calc(50% - 10px);
+    text-align: center;
+}
+
+.movie-option:hover,
+.date-button:hover {
+    background-color: #007BFF;
+    color: #fff;
+    border-color: #007BFF;
+}
+
+/* Active State */
+.movie-option.active,
+.date-button.active {
+    background-color: #007BFF;
+    color: #fff;
+    border-color: #0056b3;
+}
+
+/* Time Container */
+#timeContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Time Buttons */
+#timeContainer button {
+    background-color: #f5f5f5;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    flex: 1 1 calc(33% - 10px);
+    text-align: center;
+}
+
+#timeContainer button:hover,
+#timeContainer button.active {
+    background-color: #28a745;
+    color: #fff;
+    border-color: #1e7e34;
+}
+
+/* Form Submit & Home Buttons */
+.form-group input[type="submit"],
+.form-group button {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+    width: 100%;
+}
+
+.form-group input[type="submit"]:hover,
+.form-group button:hover {
+    background-color: #0056b3;
+}
+.home-btn{
+     background-color: rgb(10, 10, 10);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+    width: 100%;
+}
+/* Responsive */
+@media (max-width: 480px) {
+    .movie-option,
+    .date-button {
+        flex: 1 1 100%;
+    }
+
+    #timeContainer button {
+        flex: 1 1 48%;
+    }
+}
+
